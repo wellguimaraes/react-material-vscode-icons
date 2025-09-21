@@ -1,0 +1,19 @@
+import * as React from "react";
+
+export function SnowpackLight(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width={16}
+      height={16}
+      {...props}
+      className="@SnowpackLight"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="-30 -94 700 700"
+    >
+      <path
+        fill="#607d8b"
+        d="M600.53 440.27 344.04 41.29a28.5 28.5 0 0 0-48.092 0L39.458 440.27a28.499 28.499 0 0 0 24.046 43.639h512.98a28.499 28.499 0 0 0 24.046-43.639M320 108.97l75.7 118.45H320l-56.998 56.998-33.842-33.842z"
+      />
+    </svg>
+  )
+}

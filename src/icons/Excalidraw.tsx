@@ -1,0 +1,19 @@
+import * as React from "react";
+
+export function Excalidraw(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width={16}
+      height={16}
+      {...props}
+      className="@Excalidraw"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 16 16"
+    >
+      <path
+        fill="#5c6bc0"
+        d="m15 1-5 1-9 10 3 3 10-9zm-4 3h1v1h-1zm1 5-3 3 4 3 2-2zM7 4 4 7 2 5 1 1l4 1z"
+      />
+    </svg>
+  )
+}

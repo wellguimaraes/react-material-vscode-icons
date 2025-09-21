@@ -1,0 +1,17 @@
+import * as React from "react";
+
+export function Slint(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width={16}
+      height={16}
+      {...props}
+      className="@Slint"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 16 16"
+    >
+      <path fill="#2979ff" d="M12 1 3 7l5 2-2-2Z" />
+      <path fill="#2979ff" d="m4 15 9-6-5-2 2 2Z" />
+    </svg>
+  )
+}

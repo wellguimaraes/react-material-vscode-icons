@@ -1,0 +1,82 @@
+{
+  "name": "react-material-vscode-icons",
+  "version": "0.1.0",
+  "description": "React components for VSCode Material Icon Theme - file and folder icons for your React applications",
+  "keywords": [
+    "react",
+    "icons",
+    "vscode",
+    "material",
+    "file-icons",
+    "folder-icons",
+    "typescript",
+    "components"
+  ],
+  "author": "Wellington Guimarães",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wellguimaraes/react-material-vscode-icons.git"
+  },
+  "homepage": "https://github.com/wellguimaraes/react-material-vscode-icons#readme",
+  "bugs": {
+    "url": "https://github.com/wellguimaraes/react-material-vscode-icons/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./icons": {
+      "types": "./dist/icons/index.d.ts",
+      "import": "./dist/icons/index.mjs",
+      "require": "./dist/icons/index.js"
+    },
+    "./generator": {
+      "types": "./dist/generator.d.ts",
+      "import": "./dist/generator.mjs",
+      "require": "./dist/generator.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "generate": "tsx src/generator.ts",
+    "lint": "eslint src --ext .ts,.tsx",
+    "lint:fix": "eslint src --ext .ts,.tsx --fix",
+    "format": "prettier --write src/**/*.{ts,tsx}",
+    "format:check": "prettier --check src/**/*.{ts,tsx}",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build",
+    "bump-deps": "npx npm-check-updates -u"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.1.13",
+    "@typescript-eslint/eslint-plugin": "^8.44.0",
+    "@typescript-eslint/parser": "^8.44.0",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.6.2",
+    "react": "^19.1.1",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1"
+  }
+}

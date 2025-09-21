@@ -1,0 +1,20 @@
+import * as React from "react";
+
+export function Roblox(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width={16}
+      height={16}
+      {...props}
+      className="@Roblox"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 500 500"
+    >
+      <path
+        fill="#42a5f5"
+        d="m127.87 38.084 334.05 89.432-36.055 135.03-199.37-53.377-10.251 38.177-134.68-36.056zm244.26 423.83L38.08 372.482l36.056-135.03 199.01 53.377 10.251-38.176 135.03 36.055z"
+        clipRule="evenodd"
+      />
+    </svg>
+  )
+}

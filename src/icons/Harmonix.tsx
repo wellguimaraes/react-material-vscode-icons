@@ -1,0 +1,19 @@
+import * as React from "react";
+
+export function Harmonix(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width={16}
+      height={16}
+      {...props}
+      className="@Harmonix"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 32 32"
+    >
+      <path
+        fill="#536dfe"
+        d="M27 13 16 2 5 13l8 8-6 6 3 3 6-6 6 6 3-3-6-6zm-17 0 6-6 6 6-6 6z"
+      />
+    </svg>
+  )
+}
